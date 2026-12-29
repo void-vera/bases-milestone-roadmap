@@ -1,5 +1,7 @@
 # Bases Milestone Roadmap
 
+![Bases Milestone Roadmap preview](docs/preview.png)
+
 Bases Milestone Roadmap reads start and due date frontmatter properties from your Markdown notes, draws a horizontal milestone timeline inside Obsidian, computes schedule slack, flags overdue or at-risk items, and exports Markdown roadmap summaries.
 
 ## What it does
