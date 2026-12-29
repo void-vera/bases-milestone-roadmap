@@ -1,0 +1,248 @@
+.bmr-modal {
+  max-width: 920px;
+  width: 92vw;
+}
+
+.bmr-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bmr-subtitle {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.bmr-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.bmr-stat-card {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bmr-stat-label {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.bmr-stat-value {
+  font-size: var(--font-ui-large);
+  font-weight: var(--font-semibold);
+  color: var(--text-normal);
+}
+
+.bmr-stat-card--overdue .bmr-stat-value {
+  color: var(--color-red);
+}
+
+.bmr-stat-card--at-risk .bmr-stat-value {
+  color: var(--color-orange);
+}
+
+.bmr-stat-card--completed .bmr-stat-value {
+  color: var(--color-green);
+}
+
+.bmr-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.bmr-control-input {
+  flex: 1 1 180px;
+  min-width: 140px;
+}
+
+.bmr-control-select {
+  min-width: 120px;
+}
+
+.bmr-timeline-axis {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-ui-smaller);
+  font-family: var(--font-monospace);
+  color: var(--text-muted);
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  margin-bottom: 8px;
+}
+
+.bmr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 52vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.bmr-row {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: var(--background-primary);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bmr-row-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bmr-row-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.bmr-row-link {
+  font-weight: var(--font-medium);
+  color: var(--text-normal);
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+}
+
+.bmr-row-link:hover {
+  color: var(--interactive-accent);
+  text-decoration: underline;
+}
+
+.bmr-group-badge {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 1px 6px;
+}
+
+.bmr-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-ui-smaller);
+  font-family: var(--font-monospace);
+  color: var(--text-muted);
+}
+
+.bmr-slack-pill {
+  border-radius: var(--radius-s);
+  padding: 1px 6px;
+  font-weight: var(--font-medium);
+}
+
+.bmr-slack-pill--overdue {
+  background: var(--background-modifier-error);
+  color: var(--text-on-accent);
+}
+
+.bmr-slack-pill--at-risk {
+  background: var(--color-orange);
+  color: var(--text-on-accent);
+}
+
+.bmr-slack-pill--on-track {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.bmr-slack-pill--upcoming {
+  background: var(--background-secondary-alt);
+  color: var(--text-normal);
+}
+
+.bmr-slack-pill--completed {
+  background: var(--color-green);
+  color: var(--text-on-accent);
+}
+
+.bmr-track {
+  position: relative;
+  height: 14px;
+  border-radius: var(--radius-s);
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  overflow: hidden;
+}
+
+.bmr-bar {
+  position: absolute;
+  top: 1px;
+  bottom: 1px;
+  left: var(--bmr-bar-left, 0%);
+  width: var(--bmr-bar-width, 2%);
+  min-width: 6px;
+  border-radius: var(--radius-s);
+}
+
+.bmr-bar--overdue {
+  background: var(--color-red);
+}
+
+.bmr-bar--at-risk {
+  background: var(--color-orange);
+}
+
+.bmr-bar--on-track {
+  background: var(--interactive-accent);
+}
+
+.bmr-bar--upcoming {
+  background: var(--color-blue);
+  opacity: 0.7;
+}
+
+.bmr-bar--completed {
+  background: var(--color-green);
+  opacity: 0.85;
+}
+
+.bmr-today-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--bmr-today-left, 0%);
+  width: 2px;
+  background: var(--text-error);
+  pointer-events: none;
+}
+
+.bmr-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: var(--radius-s);
+}
+
+.bmr-issues {
+  margin-top: 10px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
