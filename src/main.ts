@@ -50,6 +50,10 @@ const MAX_MODAL_ROWS = 200;
 export default class BasesMilestoneRoadmapPlugin extends Plugin {
   settings: BasesMilestoneRoadmapSettings = { ...DEFAULT_SETTINGS };
 
+  onunload(): void {
+    super.onunload();
+  }
+
   async onload(): Promise<void> {
     await this.loadSettings();
 
@@ -402,6 +406,10 @@ class BasesMilestoneRoadmapSettingTab extends PluginSettingTab {
   display(): void {
     const { containerEl } = this;
     containerEl.empty();
+    new Setting(containerEl)
+      .setName('Docs and companion starter vaults')
+      .setDesc('Offline guides, free Bases Lite vault, and starter templates at https://voidvera.com/starter-vaults/ .');
+
 
     new Setting(containerEl)
       .setName("Start date property")

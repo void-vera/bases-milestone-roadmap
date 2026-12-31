@@ -1,7 +1,5 @@
 # Bases Milestone Roadmap
 
-![Bases Milestone Roadmap preview](docs/preview.png)
-
 Bases Milestone Roadmap reads start and due date frontmatter properties from your Markdown notes, draws a horizontal milestone timeline inside Obsidian, computes schedule slack, flags overdue or at-risk items, and exports Markdown roadmap summaries.
 
 ## What it does
@@ -53,3 +51,8 @@ npm test
 npm run lint
 npm run verify
 ```
+
+## Companion Starter Vaults
+
+- Try the free [Obsidian Bases Lite Starter Vault ($0)](https://voidvera.com/starter-vaults/void-vera-bases-lite-free-v1.0.0.zip) with ready-to-use `.base` views and CSS presets.
+- Pair this plugin with the [Obsidian Bases Command OS Vault ($29)](https://voidvera.com/starter-vaults/) or get all 15 verified Starter Vaults ($79 once) at [voidvera.com/starter-vaults](https://voidvera.com/starter-vaults/).
