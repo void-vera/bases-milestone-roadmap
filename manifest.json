@@ -1,14 +1,13 @@
 {
   "id": "bases-milestone-roadmap",
   "name": "Bases Milestone Roadmap",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.6.0",
   "description": "Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.",
-  "author": "Void Vera",
+  "author": "Community Vault Tools",
   "authorUrl": "https://voidvera.com",
   "isDesktopOnly": false,
   "fundingUrl": {
-    "GitHub Sponsors": "https://github.com/sponsors/void-vera",
-    "Starter Vaults": "https://voidvera.com"
+    "Starter Vaults": "https://voidvera.com/starter-vaults/"
   }
 }
