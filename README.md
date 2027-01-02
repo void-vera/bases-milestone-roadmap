@@ -56,3 +56,6 @@ npm run verify
 
 - Try the free [Obsidian Bases Lite Starter Vault ($0)](https://voidvera.com/starter-vaults/void-vera-bases-lite-free-v1.0.0.zip) with ready-to-use `.base` views and CSS presets.
 - Pair this plugin with the [Obsidian Bases Command OS Vault ($29)](https://voidvera.com/starter-vaults/) or get all 15 verified Starter Vaults ($79 once) at [voidvera.com/starter-vaults](https://voidvera.com/starter-vaults/).
+- Install verified beta releases via BRAT at [voidvera.com/brat/](https://voidvera.com/brat/).
+- Convert Dataview queries locally in your browser with zero uploads at [voidvera.com/tools/dataview-to-bases/](https://voidvera.com/tools/dataview-to-bases/).
+- Request $249 University Lab or $490 50-seat Department Net-30 PO/invoice packets at [voidvera.com/academic-lab/invoice/](https://voidvera.com/academic-lab/invoice/).
